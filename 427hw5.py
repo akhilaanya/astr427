@@ -75,7 +75,7 @@ This applies to del_t2 but not del_t1 which is del_t1 = 0.01 > 0.005 > 0.002 = d
 
 #Problem 3
 del_x2 = 0.001
-del_t3 = 0.99 * (del_x2 ** 2)/(2 * alpha)
+del_t3 = 0.99 * (del_x2 ** 2)/(2 * alpha) #here is my appropriate t that meets the stability criterion (below the actual limit)
 x3 = np.arange(0, 1 + del_x2, del_x2)
 t3 = np.arange(0, 0.4 + del_t3, del_t3)
 

@@ -66,6 +66,13 @@ plt.ylabel("u(x, t)")
 plt.legend()
 plt.show()
 
+'''
+The stability criteria from the FD method is much less than the del_t1 (del_t = (0.99* (0.1)^2 / 2) = ~0.005 in this homework)
+wo in order to be a stable solution, del_t has to be less than 0.005.
+This applies to del_t2 but not del_t1 which is del_t1 = 0.01 > 0.005 > 0.002 = del_t2
+
+'''
+
 #Problem 3
 del_x2 = 0.001
 del_t3 = 0.99 * (del_x2 ** 2)/(2 * alpha)
@@ -131,6 +138,10 @@ plt.ylim(-20, 100)
 plt.legend()
 plt.grid(True)
 plt.show()
+
+'''
+CN seems to be always pretty stable, for any del_t such as 0.01 which didn't work above in problem 2 with the explicit FD method. 
+'''
 
 
 
